@@ -1,6 +1,7 @@
 # 🅿️ Smart Parking System
 
 A comprehensive demonstration of Java OOP concepts with an interactive frontend dashboard.
+<img width="1890" height="1077" alt="Screenshot 2026-05-09 183656" src="https://github.com/user-attachments/assets/4129e997-e278-4092-8417-989e9771b26b" />
 
 ## Project Structure
 
